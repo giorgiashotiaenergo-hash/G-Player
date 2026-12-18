@@ -1,0 +1,6 @@
+{
+  "name": "MediaVault — აუდიო და ვიდეო ამომღები სტუდია",
+  "description": "ამოიღეთ აუდიო და ვიდეო მასალა ნებისმიერი ლინკიდან და შეინახეთ MP4, MKV, WEBM, MOV, MP3, WAV, FLAC, M4A, OGG და OPUS ფორმატებში.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
